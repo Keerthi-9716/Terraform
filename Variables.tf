@@ -1,26 +1,37 @@
-# -------- Global Variables -------------
-
+# ----------------------------
+# Resource Group Variables
+# ----------------------------
 variable "resource_group_name" {
-  type    = string
-  default = "Keerthi_RG"
+  description = "Name of the Azure Resource Group"
+  type        = string
 }
 
 variable "location" {
-  type    = string
-  default = "East US"
+  description = "Azure region to deploy resources"
+  type        = string
 }
 
+# ----------------------------
+# Storage Account Variables
+# ----------------------------
 variable "storage_account_name" {
-  type    = string
-  default = "keerthistorage12345"   # storage account must be unique and lowercase
+  description = "Name of the Azure Storage Account (must be globally unique)"
+  type        = string
 }
 
+# ----------------------------
+# App Service Plan Variables
+# ----------------------------
 variable "app_service_plan_name" {
-  type    = string
-  default = "keerthi-appservice-plan"
+  description = "Name of the App Service Plan"
+  type        = string
 }
 
+# ----------------------------
+# Web App Variables
+# ----------------------------
 variable "web_app_name" {
-  type    = string
-  default = "keerthiwebappdemo001"  # must be globally unique
+  description = "Name of the Azure Web App"
+  type        = string
 }
+
